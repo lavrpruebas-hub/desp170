@@ -18,6 +18,8 @@ function App() {
         <div>
           <h1>Sesión Despligue en Vercel</h1>
           <p>Esta es la tercera versión de mi aplicación y nos volvimos internacionales</p>
+          <p>Esto se está ejecutando desde la rama pruebas</p>
+          <br />
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
