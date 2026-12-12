@@ -17,7 +17,7 @@ function App() {
         </div>
         <div>
           <h1>Sesión Despligue en Vercel</h1>
-          <p>Esta es la primer versión de mi aplicación</p>
+          <p>Esta es la segunda versión de mi aplicación y estamos vendiendo mucho</p>
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
